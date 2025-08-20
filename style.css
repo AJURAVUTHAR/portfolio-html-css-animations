@@ -1,0 +1,231 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Playfair Display", serif;
+}
+nav{
+    margin-left: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+nav img{
+    height: 100px;
+    width: 100px;
+}
+nav li{
+    display: inline;
+    margin-right: 20px;
+} 
+nav a{
+color: black;
+text-decoration: none;
+font-size: 20px;
+font-weight: 650;
+
+}
+/* home */
+#home{
+    margin-left:100px 0px 0px 100px ;
+    height: 70vh;
+ 
+
+}
+.home_contants h1{
+  font-family: "Kaushan Script", cursive;
+  font-size: 40px;
+  margin-top: 50px;
+}
+.home_contants{
+    width: 30%;
+    margin-left: 100px;
+}
+
+
+.home_contants p{
+    margin-top: 20px;
+}
+.home_contants a{
+    margin-top: 100PX;
+    text-decoration: none;
+    background-color: black;
+    padding: 5px;
+    border-radius: 7px;
+    color: wheat;
+}
+.secondname{
+    color:yellow;
+     font-family: "Kaushan Script", cursive;
+}
+.home-page{
+    width: 60%;
+    height: 73vh;
+    position:absolute;
+    right: 0;
+    bottom: 100px;
+}
+ .image{
+    position: absolute;
+    height:100% ;
+    top: 0;
+    left: 0;
+    transition: left;
+    margin-left: 300px;
+    
+
+}.home-page:hover #girl{
+    left: -110px;
+
+}
+.home-page:hover #shape{
+    top: -110px;
+}
+
+
+/* about me */
+.main-head{
+    text-align: center;
+}
+.sub-head{
+    text-align: center;
+    color: green;
+}
+.about-container{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 100px;
+    align-items: center;
+}
+.about-image img{
+    width: 80%;
+    margin-left: 100px;
+}
+
+
+.about-contents p{
+    width: 80%;
+    text-align: justify;
+    font-size: large;
+    margin-top: 20px;
+
+}
+.about-contents ul{
+    list-style:none;
+    font-size: large;
+}
+.about-contents li{
+    margin: 10px;
+}
+/* skills */
+#skills{
+    margin-left: 100px;
+}
+.skills-container{
+    display: grid;
+    grid-template-columns: auto auto;
+    margin-top: 200px;
+    gap: 80px;
+}
+/* contact */
+.contact{
+    margin-left: 100px;
+}
+.contact-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+.contact-container i{
+    font-size: 40px;
+}
+
+
+.bars{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.bar1{
+    background-color: black;
+    height: .8rem;
+    width: 100%;
+    border-radius: .8rem;
+    position: absolute;
+    top: 30px;
+}
+.bar2
+{
+    background-color: orange;
+    width: 86%;
+    position: absolute;
+}
+.bar3{
+    background-color: orange;
+    width: 40%;
+    position: absolute;
+}
+.bar4{
+    background-color: orange;
+    width: 50%;
+    position: absolute;
+}
+.bar5{
+    background-color: orange;
+    width: 50%;
+    position: absolute;
+}
+.icon-container a{
+   color: black;
+
+}
+.icon-container{
+    margin-right: 25px;
+    padding: 15px;
+}
+.icon-container:hover{
+    background-image:linear-gradient(to right, rgb(244, 208, 30), red) ;
+    border-radius: 50%;
+    animation: rotate 4s;
+}
+@keyframes rotate{
+    0%{
+        transform: rotate(30deg);
+        background-image:linear-gradient(to right, rgb(244, 208, 30),red) ; 
+    }
+    25%{
+        transform: rotate(-30deg);
+ background-image:linear-gradient(to top, rgb(244, 208, 30),red) ;
+    }
+    50%{
+        transform: rotate(30deg);
+ background-image:linear-gradient(to left, rgb(244, 208, 30), red) ;
+    }
+    75%
+    {
+        transform: rotate(-30deg);
+ background-image:linear-gradient(to bottom, rgb(244, 208, 30), red) ;
+    }
+}
+footer p{
+    text-align: center;
+    margin-top:70px ;
+    font-weight: 600;
+}
+footer div{
+    float: right;
+    margin-right: 15px;
+}
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+    width: 10px;
+}
+::-webkit-scrollbar-track{
+    background-color: rgb(0, 255, 213);
+}
+::-webkit-scrollbar-thumb{
+    background-color: wheat;
+    border-radius: 10px;
+}
